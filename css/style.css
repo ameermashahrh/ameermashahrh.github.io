@@ -1147,6 +1147,7 @@ img {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 380px));
     justify-content: center;
     gap: 25px;
+    align-items: start;
 }
 
 .experience-card {
