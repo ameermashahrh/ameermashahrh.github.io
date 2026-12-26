@@ -1282,6 +1282,7 @@ img {
     border-radius: 10px;
     transition: all 0.3s ease;
     overflow: hidden;
+    .experience-certificate .certificate-proof + .certificate-proof { margin-top: 10px; }
 }
 
 .certificate-proof:hover {
