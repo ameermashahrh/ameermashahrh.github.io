@@ -3,14 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Old GitHub Pages address -> new address -->
     <script>
-if (location.hostname === "ameermashahrh.github.io") {
-    location.replace("https://ameermashahrh.vercel.app" + location.pathname + location.search + location.hash);
-}
-</script>
-<title>Ameer Mashahreh | Computer Engineering and Software Development</title>
-    <!-- Meta Tags for SEO -->
-        <meta name="description" content="Portfolio of Ameer Mashahreh, Computer Engineering student at Al-Quds University. Python projects, cybersecurity, AI, and certificates.">
+    if (location.hostname === "ameermashahrh.github.io") {
+        location.replace("https://ameermashahrh.vercel.app" + location.pathname + location.search + location.hash);
+    }
+    </script>
+
+    <!-- Theme (runs before paint to avoid a flash) -->
+    <script>(function(){var t="dark";try{t=localStorage.getItem("theme")||"dark"}catch(e){}document.documentElement.setAttribute("data-theme",t)})();</script>
+
+    <title>Ameer Mashahreh | Computer Engineering and Software Development</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Portfolio of Ameer Mashahreh, Computer Engineering student at Al-Quds University. Python projects, cybersecurity, AI, and certificates.">
     <meta name="keywords" content="Ameer Mashahreh, Computer Engineering, Al-Quds University, Software Development, AI, Cybersecurity, Portfolio">
     <meta name="author" content="Ameer Mashahreh">
     <meta name="robots" content="index, follow">
@@ -18,7 +25,7 @@ if (location.hostname === "ameermashahrh.github.io") {
 
     <!-- Open Graph / Social Media -->
     <meta property="og:site_name" content="Ameer Mashahreh">
-    <meta property="og:title" content="Ameer Mashahreh | Computer Engineering Student and Developer">
+    <meta property="og:title" content="Ameer Mashahreh | Computer Engineering and Software Development">
     <meta property="og:description" content="Python projects, cybersecurity, AI, and certificates. Computer Engineering student at Al-Quds University.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ameermashahrh.vercel.app/">
@@ -32,7 +39,7 @@ if (location.hostname === "ameermashahrh.github.io") {
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ameer Mashahreh | Computer Engineering Student and Developer">
+    <meta name="twitter:title" content="Ameer Mashahreh | Computer Engineering and Software Development">
     <meta name="twitter:description" content="Python projects, cybersecurity, AI, and certificates.">
     <meta name="twitter:image" content="https://ameermashahrh.vercel.app/images/og-image-v2.jpg">
 
@@ -41,16 +48,12 @@ if (location.hostname === "ameermashahrh.github.io") {
     <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
     <link rel="apple-touch-icon" href="images/logo.png">
 
-    <!-- PWA Manifest -->
+    <!-- PWA -->
     <link rel="manifest" href="/manifest.json">
-
-    <!-- PWA Icons -->
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Ameer Portfolio">
-
-    <!-- Theme Color -->
-    <meta name="theme-color" content="#38bdf8">
+    <meta name="theme-color" content="#0a0e1a">
 
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -61,9 +64,12 @@ if (location.hostname === "ameermashahrh.github.io") {
     <!-- EmailJS -->
     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
 
-    <!-- Main CSS -->
+    <!-- Main CSS + light theme -->
     <link rel="stylesheet" href="css/style.css">
-        <script type="application/ld+json">
+    <link rel="stylesheet" href="css/light.css">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
@@ -145,6 +151,7 @@ if (location.hostname === "ameermashahrh.github.io") {
             </nav>
 
             <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Switch between light and dark mode"><i class="fas fa-sun"></i></button>
                 <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
                     <i class="fas fa-bars"></i>
                 </button>
@@ -340,7 +347,7 @@ if (location.hostname === "ameermashahrh.github.io") {
 
                     <div class="skill-item" data-aos="fade-right" data-aos-delay="200">
                         <div class="skill-info">
-                            <span><i class="fab fa-git-alt"></i> Git & GitHub</span>
+                            <span><i class="fab fa-git-alt"></i> Git &amp; GitHub</span>
                             <span class="skill-percent">85%</span>
                         </div>
                         <div class="progress-bar">
@@ -407,7 +414,7 @@ if (location.hostname === "ameermashahrh.github.io") {
                 <div class="section-heading" data-aos="fade-up">
                     <span class="section-label">MY WORK</span>
                     <h2>Featured <span>Projects</span></h2>
-                    <p>Transforming ideas into innovative solutions with Python & Streamlit</p>
+                    <p>Transforming ideas into innovative solutions with Python &amp; Streamlit</p>
                 </div>
 
                 <div class="projects-grid">
@@ -498,7 +505,7 @@ if (location.hostname === "ameermashahrh.github.io") {
                         <div class="project-icon"><i class="fas fa-building"></i></div>
                         <h3>NEXUS Global Matrix OS</h3>
                         <p class="project-description">
-                            Smart Stadium Operations Center & Digital Twin with real-time attendance monitoring, 3D structural mapping, and strategic command center features.
+                            Smart Stadium Operations Center &amp; Digital Twin with real-time attendance monitoring, 3D structural mapping, and strategic command center features.
                         </p>
                         <div class="project-details">
                             <div class="project-detail-item">
@@ -540,12 +547,12 @@ if (location.hostname === "ameermashahrh.github.io") {
             </div>
         </section>
 
-               <!-- EXPERIENCE SECTION -->
+        <!-- EXPERIENCE SECTION -->
         <section id="experience" class="section experience-section">
             <div class="container">
                 <div class="section-heading" data-aos="fade-up">
                     <span class="section-label">MY EXPERIENCE</span>
-                    <h2>Experience & <span>Activities</span></h2>
+                    <h2>Experience &amp; <span>Activities</span></h2>
                     <p>Professional journey and community involvement</p>
                 </div>
 
@@ -609,14 +616,15 @@ if (location.hostname === "ameermashahrh.github.io") {
                             </div>
                         </div>
                     </div>
-                                                         <!-- BIN X TECH - Technical Community -->
+
+                    <!-- BIN X TECH - Technical Community -->
                     <div class="experience-card glass-card" data-aos="fade-up" data-aos-delay="300">
                         <div class="experience-header">
                             <div class="experience-icon">
                                 <i class="fas fa-trophy"></i>
                             </div>
                             <div class="experience-company">
-                                <h3>BIN X TECH Community</h3>
+                                <h3>BIN X TECH – Technical Community</h3>
                                 <span class="experience-role">Official Member &amp; Competition Organizer</span>
                                 <span class="experience-date"><i class="far fa-calendar-alt"></i> 2026</span>
                             </div>
@@ -629,11 +637,6 @@ if (location.hostname === "ameermashahrh.github.io") {
                                 <li><i class="fas fa-check-circle"></i> Worked with the community team to run the event smoothly</li>
                             </ul>
                             <div class="experience-certificate">
-                                <a href="images/binx-phase-one.jpg" target="_blank" rel="noopener noreferrer" class="certificate-proof">
-                                    <img src="images/binx-phase-one.jpg" alt="BinX Tech Phase One: The Blueprint certificate, with distinction" class="certificate-thumbnail">
-                                    <span>View Phase One Certificate</span>
-                                    <i class="fas fa-arrow-up-right-from-square"></i>
-                                </a>
                                 <a href="images/binx-membership.jpg" target="_blank" rel="noopener noreferrer" class="certificate-proof">
                                     <img src="images/binx-membership.jpg" alt="BinX Tech Technical Community membership certificate" class="certificate-thumbnail">
                                     <span>View Membership Certificate</span>
@@ -657,7 +660,7 @@ if (location.hostname === "ameermashahrh.github.io") {
             <div class="container">
                 <div class="section-heading" data-aos="fade-up">
                     <span class="section-label">MY CERTIFICATES</span>
-                    <h2>Certificates & <span>Awards</span></h2>
+                    <h2>Certificates &amp; <span>Awards</span></h2>
                     <p>Professional certifications and academic achievements</p>
                 </div>
 
@@ -679,7 +682,7 @@ if (location.hostname === "ameermashahrh.github.io") {
                             </div>
                         </div>
                         <div class="certificate-info">
-                            <h3>AI Foundations & MVP Bootcamp</h3>
+                            <h3>AI Foundations &amp; MVP Bootcamp</h3>
                             <p>Issued by: <strong style="color: #3b82f6;">BIN X Tech</strong></p>
                             <p class="certificate-description">A 10-hour intensive training program covering AI fundamentals, machine learning concepts, and MVP development strategies.</p>
                             <span class="certificate-date"><i class="far fa-calendar-alt"></i> May 24, 2026</span>
@@ -704,7 +707,7 @@ if (location.hostname === "ameermashahrh.github.io") {
                             </div>
                         </div>
                         <div class="certificate-info">
-                            <h3>Cybersecurity & Bug Bounty Bootcamp</h3>
+                            <h3>Cybersecurity &amp; Bug Bounty Bootcamp</h3>
                             <p>Issued by: <strong style="color: #10b981;">SEED</strong></p>
                             <p class="certificate-description">Advanced cybersecurity training covering vulnerability assessment, penetration testing, and bug bounty hunting techniques.</p>
                             <span class="certificate-date"><i class="far fa-calendar-alt"></i> October 16, 2025</span>
@@ -731,9 +734,9 @@ if (location.hostname === "ameermashahrh.github.io") {
                         <div class="certificate-info">
                             <h3>Python Projects Development</h3>
                             <p>Issued by: <strong style="color: #facc15;">Zytek Engineer</strong></p>
-                            <p class="certificate-description">Focused on Object-Oriented Programming (OOP), file handling, and version control using Git & GitHub.</p>
+                            <p class="certificate-description">Focused on Object-Oriented Programming (OOP), file handling, and version control using Git &amp; GitHub.</p>
                             <span class="certificate-date"><i class="far fa-calendar-alt"></i> July 12, 2026</span>
-                            <span class="certificate-credential">Focus: OOP, Git & GitHub</span>
+                            <span class="certificate-credential">Focus: OOP, Git &amp; GitHub</span>
                         </div>
                     </div>
 
@@ -779,7 +782,7 @@ if (location.hostname === "ameermashahrh.github.io") {
                             </div>
                         </div>
                         <div class="certificate-info">
-                            <h3>Ethical Hacking & Kali Linux</h3>
+                            <h3>Ethical Hacking &amp; Kali Linux</h3>
                             <p>Issued by: <strong style="color: #facc15;">ZyTek Engineers</strong></p>
                             <p class="certificate-description">Comprehensive course covering ethical hacking concepts, penetration testing, and Kali Linux tools in a legal and responsible manner.</p>
                             <span class="certificate-date"><i class="far fa-calendar-alt"></i> August 24, 2026</span>
@@ -787,7 +790,7 @@ if (location.hostname === "ameermashahrh.github.io") {
                         </div>
                     </div>
 
-                    <!-- Certificate 6 - SED (AI Bootcamp) - -->
+                    <!-- Certificate 6 - SED (AI Bootcamp) -->
                     <div class="certificate-card glass-card" data-aos="zoom-in" data-aos-delay="600">
                         <div class="certificate-image">
                             <img src="images/certificate7.jpg.PNG" alt="AI Bootcamp certificate from SED" loading="lazy" onerror="this.style.display='none'">
@@ -805,7 +808,7 @@ if (location.hostname === "ameermashahrh.github.io") {
                         </div>
                         <div class="certificate-info">
                             <h3>AI Bootcamp</h3>
-                            <p>Issued by: <strong style="color: #10b981;">SED (Society of Engineers & Developers)</strong></p>
+                            <p>Issued by: <strong style="color: #10b981;">SED (Society of Engineers &amp; Developers)</strong></p>
                             <p class="certificate-description">Successfully completed the AI Bootcamp, demonstrating dedication, active participation, and enthusiasm throughout the program.</p>
                             <span class="certificate-date"><i class="far fa-calendar-alt"></i> October 29, 2026</span>
                             <span class="certificate-credential">Certificate of Achievement</span>
@@ -820,7 +823,7 @@ if (location.hostname === "ameermashahrh.github.io") {
                                 <i class="fas fa-award"></i> Certificate
                             </span>
                             <div class="certificate-overlay">
-                                <a href="images/binx-phase-one.jpg" target="_blank" class="btn btn-3d btn-3d-primary btn-sm">
+                                <a href="images/binx-phase-one.jpg" target="_blank" rel="noopener noreferrer" class="btn btn-3d btn-3d-primary btn-sm">
                                     <i class="fas fa-eye"></i> View
                                 </a>
                                 <a href="images/binx-phase-one.jpg" download class="btn btn-3d btn-3d-secondary btn-sm">
@@ -980,7 +983,7 @@ if (location.hostname === "ameermashahrh.github.io") {
     
     <!-- Main JavaScript -->
     <script src="js/script.js"></script>
-        <!-- VIDEO LIGHTBOX -->
+    <!-- VIDEO LIGHTBOX (used by the older video script; harmless otherwise) -->
     <div id="videoLightbox" class="lightbox">
         <span class="video-close">&times;</span>
         <video id="lightboxVideo" class="lightbox-content" controls playsinline></video>

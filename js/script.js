@@ -1,4 +1,25 @@
 // =========================================
+// THEME TOGGLE (dark / light)
+// =========================================
+(function () {
+    const root = document.documentElement;
+    const btn = document.getElementById('themeToggle');
+    const icon = btn ? btn.querySelector('i') : null;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    function paint(t) {
+        if (icon) icon.className = t === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+        if (btn) btn.setAttribute('aria-label', t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+        if (meta) meta.setAttribute('content', t === 'dark' ? '#0a0e1a' : '#f8fafc');
+    }
+    paint(root.getAttribute('data-theme') || 'dark');
+    if (btn) btn.addEventListener('click', () => {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        paint(next);
+    });
+})();
+// =========================================
 // LOADING SCREEN
 // =========================================
 window.addEventListener("load", () => {
